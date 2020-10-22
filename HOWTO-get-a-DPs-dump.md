@@ -4,7 +4,7 @@ It is possible to get the dump of all DPs with 2 different methods.
 
 ## Using tuyadebug.tgz package 
 
-Download the tuyadebug.tgz package from the main repository page, extract it and run the `test.py` script passing it the correct parameters. The script will detect all the available DPs of the device and report their current values (i.e., the "DPs dump").
+Download the [tuyadebug.tgz](https://github.com/rospogrigio/localtuya/raw/master/tuyadebug.tgz) package, extract it and run the `test.py` script passing it the correct parameters. The script will detect all the available DPs of the device and report their current values (i.e., the "DPs dump").
 See the example below for an example of execution of the script and the expected output:
 
 ```
