@@ -20,7 +20,7 @@ INFO:localtuya:COMPLETE response from device <deviceID> [<IPaddress>].
 
 **** deviceInfo returned OK ****
 
-TuyaPower (Tuya Power Stats) [0.0.19]
+TuyaDebug (Tuya DPs dump) [1.0.0]
 
 Device <deviceID> at <IPaddress> key <localKey> protocol 3.3 dev_type type_0a:
     DPS [1] VALUE [False]
