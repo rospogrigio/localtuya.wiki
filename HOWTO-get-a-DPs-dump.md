@@ -32,8 +32,3 @@ Device <deviceID> at <IPaddress> key <localKey> protocol 3.3 dev_type type_0a:
     DPS [20] VALUE [2218]
     DPS [26] VALUE [0]
 ```
-
-## Using the config flow "debug option"
-
-This section will be updated soon, when this option will be merged into the main branch.
-
