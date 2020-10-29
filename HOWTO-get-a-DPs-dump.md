@@ -1,6 +1,6 @@
-It is possible to get the dump of all DPs with 2 different methods. 
+It is possible to get the dump of all DPs with the following method. 
 
-**Note: with both methods, the device might be able to accept only one connection at a time. If this is the case, close all Tuya apps (and/or disconnect the mobile phones running them) before trying these methods.**
+**Note: the device might be able to accept only one connection at a time. If this is the case, close all Tuya apps (and/or disconnect the mobile phones running them) before trying.**
 
 ## Using tuyadebug.tgz package 
 
