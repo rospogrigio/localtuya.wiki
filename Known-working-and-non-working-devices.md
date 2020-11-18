@@ -14,6 +14,6 @@ This page is listing currently known devices with the corresponding values to us
 |GU10|LSC Smart Action|5.0.9<sup>(V2.0)</sup>|RGBW|1|2|3|4|5|6|255|2700<sup>(1)</sup>|6500<sup>(1)</sup>||
 |Led Strip|LSC Smart Action|1.0.4|RGBW|20|21|22|23|24|25|1000|2700|6500|X<sup>(2)</sup>|
 |Bulb E27|Teckin|1.6.1|RGBW|1|2|3|4|5|6|255|2800|6200||
-|Led Strip|Etersky|1.4.0|RGB|20|21|||24|25|1000|2700|6500||
+|Led Strip|Etersky|1.4.0|RGB|20|21|||24|25|||||
 
 (1) Official specifications, seem not realistic, (2) Music mode is using phone mic through app
