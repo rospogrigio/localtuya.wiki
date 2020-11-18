@@ -4,7 +4,7 @@ This page is listing currently known devices with the corresponding values to us
 ## Switches
 |Name|Brand|Firmware|Type|ID(on/off)|Current|Power|Voltage|
 |---|---|---|---|---|---|---|---|
-|SP22|Teckin|1.0.1|smart|1|18|19|20|
+|[SP22](https://www.teckinhome.com/sp22)|Teckin|1.0.1|smart|1|18|19|20|
 
 ## Lights
 |Name|Brand|Firmware|Type|ID(on/off)|Color Mode|Brightness|Color Temp|Color|Scene|Max Brightness|Min °K|Max °K|Music Mode|
