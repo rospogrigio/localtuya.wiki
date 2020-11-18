@@ -1,0 +1,17 @@
+This page is listing currently known devices with the corresponding values to use in configurations, Data Point IDs and others
+
+
+## Switches
+|Name|Brand|Firmware|Type|ID(on/off)|Current|Power|Voltage|
+|---|---|---|---|---|---|---|---|
+|SP22|Teckin|1.0.1|smart|1|18|19|20|
+
+## Lights
+|Name|Brand|Firmware|Type|ID(on/off)|Color Mode|Brightness|Color Temp|Color|Scene|Max Brightness|Min °K|Max °K|Music Mode|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|Bulb E27|Calex|1.0.1|RGBW|20|21|22|23|24|25|1000|2200|4000||
+|GU10|Calex|5.2.1|RGBW|20|21|22|23|24|25|1000|2200|4000||
+|GU10|LSC Smart Action|5.0.9<sup>(V2.0)</sup>|RGBW|1|2|3|4|5|6|255|2700<sup>(1)</sup>|6500<sup>(1)</sup>||
+|Led Strip|LSC Smart Action|1.0.4|RGBW|20|21|22|23|24|25|1000|2700|6500|X<sup>(2)</sup>|
+
+(1) Official specifications, seem not realistic, (2) Music mode is using phone mic through app
