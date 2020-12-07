@@ -5,6 +5,7 @@ This page is listing currently known devices with the corresponding values to us
 |Name|Brand|Product Key|Firmware|Type|ID(on/off)|Current|Power|Voltage|
 |---|---|---|---|---|---|---|---|---|
 |[SP22](https://www.teckinhome.com/sp22)|Teckin|keyehvch4nnwqscm|1.0.1|smart|1|18|19|20|
+|[BNC-60](https://www.bn-link.com/collections/wifi-outlets/products/bn-link-smart-wifi-outlet-hubless-with-energy-monitoring-and-timer-function-no-hub-required-white-compatible-with-alexa-and-google-assistant-3-pack)|BN-LINK|rjz4osoyyvsxqtno|1.0.3|smart|1|18|19|20|
 
 ## Lights
 |Name|Brand|Product Key|Firmware|Type|ID(on/off)|Color Mode|Brightness|Color Temp|Color|Scene|Max Brightness|Min °K|Max °K|Music Mode|
