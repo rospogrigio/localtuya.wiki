@@ -18,3 +18,8 @@ This page is listing currently known devices with the corresponding values to us
 |Led Strip|Etersky||1.4.0|RGB|20|21|||24|25|||||
 
 (1) Official specifications, seem not realistic, (2) Music mode is using phone mic through app
+
+
+## Where to find these informations:
+- Firmware can be found in the device information in the Tuya App.
+- Product Key is available in Home Assistant > Configuration > Devices > Model
