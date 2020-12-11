@@ -19,6 +19,11 @@ This page is listing currently known devices with the corresponding values to us
 
 (1) Official specifications, seem not realistic, (2) Music mode is using phone mic through app
 
+## Dimmer (as light)
+|Name|Brand|Product Key|Firmware|ID(on/off)|Brightness|Max Brightness|
+|---|---|---|---|---|---|---|
+|[Dimmer](https://www.feit.com/product/smart-wi-fi-dimmer/)|Feit Electric|tebc75erlgslgpn5||1|2|1000|
+
 
 ## Where to find these informations:
 - Firmware can be found in the device information in the Tuya App.
