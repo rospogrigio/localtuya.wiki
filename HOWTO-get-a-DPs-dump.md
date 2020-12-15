@@ -32,3 +32,17 @@ Device <deviceID> at <IPaddress> key <localKey> protocol 3.3 dev_type type_0a:
     DPS [20] VALUE [2218]
     DPS [26] VALUE [0]
 ```
+
+## Changing value of a datapoint
+
+**Available once [#236](https://github.com/rospogrigio/localtuya/pull/236) has been merged.**
+
+It is possible to manually change the value of a datapoint using the `localtuya.set_dp` service. An example call looks like this:
+
+```yaml
+service: localtuya.set_dp
+data:
+  device_id: 11100118278aab4de001
+  dp: 1
+  value: False
+```
