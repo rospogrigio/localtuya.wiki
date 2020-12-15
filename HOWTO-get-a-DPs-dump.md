@@ -35,8 +35,6 @@ Device <deviceID> at <IPaddress> key <localKey> protocol 3.3 dev_type type_0a:
 
 ## Changing value of a datapoint
 
-**Available once [#236](https://github.com/rospogrigio/localtuya/pull/236) has been merged.**
-
 It is possible to manually change the value of a datapoint using the `localtuya.set_dp` service. An example call looks like this:
 
 ```yaml
