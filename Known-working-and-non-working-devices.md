@@ -24,6 +24,8 @@ This page is listing currently known devices with the corresponding values to us
 |---|---|---|---|---|---|---|
 |[Dimmer](https://www.feit.com/product/smart-wi-fi-dimmer/)|Feit Electric|tebc75erlgslgpn5||1|2|1000|
 
+## Diffuser (as fan and light)
+
 
 ## Where to find these informations:
 - Firmware can be found in the device information in the Tuya App.
