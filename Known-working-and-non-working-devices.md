@@ -25,9 +25,11 @@ This page is listing currently known devices with the corresponding values to us
 |[Dimmer](https://www.feit.com/product/smart-wi-fi-dimmer/)|Feit Electric|tebc75erlgslgpn5||1|2|1000|
 
 ## Diffuser (as fan and light)
-|Name|Brand|Product Key|Firmware|Type|Fan ID(on/off)|Fan Speed|Speed low|Speed high|Light ID(on/off)|Color Mode|Color|Scene|
-|---|---|---|---|---|---|---|---|---|---|---|---|---|
-|[BW-FUN3](https://www.blitzwolfeurope.com/BlitzWolfBW-FUN3-Smart-Aroma-Diffuser)|BlitzWolf|||Fan+Light|1|2|`small`|`large`|5|6|8||
+|Name|Brand|Product Key|Firmware|Type|Fan ID(on/off)|Fan Speed|Speed low|Speed high|Light ID(on/off)|Color Mode|Color|Max Brightness|Scene|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|[BW-FUN3](https://www.blitzwolfeurope.com/BlitzWolfBW-FUN3-Smart-Aroma-Diffuser)|BlitzWolf|6dwaaq5egthwitlb|3.3|Fan+Light|1|2|`small`|`large`|5|6|8|255|6<sup>(1)</sup>|
+
+(1) workaround `This adds effect, when choosing one of the effects, it starts "colorful" and you can stop it only by turning the light off and on`
 
 ## Where to find these informations:
 - Firmware can be found in the device information in the Tuya App.
